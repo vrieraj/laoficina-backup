@@ -1,9 +1,10 @@
-/* Archivo de boletines: pinta «último boletín» y la lista por años a partir de boletines/indice.json
- * (lo actualiza la GitHub Action del boletín al publicar cada edición). */
+/* Archivo de boletines: pinta «último boletín» y la lista por años. La lista la da el script de Google (acción
+ * «boletines»: los PDF de las carpetas de año de Drive compartidas en solo lectura); los enlaces abren el PDF en el visor de Drive. */
 (function () {
   'use strict';
   var caja = document.getElementById('archivo-boletines');
   if (!caja) return;
+  var URL = (document.querySelector('meta[name="suscripcion"]') || {}).content || '';
 
   function fecha(s) {
     var p = s.split('-');
@@ -15,7 +16,7 @@
   }
   function enlace(b, clase) {
     var a = document.createElement('a');
-    a.href = b.archivo;
+    a.href = b.url;
     a.className = clase || '';
     a.textContent = texto(fecha(b.fecha));
     return a;
@@ -62,8 +63,9 @@
     });
   }
 
-  fetch('boletines/indice.json', { cache: 'no-cache' })
+  if (!URL) { caja.textContent = 'El archivo de boletines todavía no está disponible.'; return; }
+  fetch(URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ accion: 'boletines' }) })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (d) { pintar(d.boletines || []); })
+    .then(function (d) { if (!d.ok) throw new Error('servicio'); pintar(d.boletines || []); })
     .catch(function () { caja.textContent = 'No se ha podido cargar el archivo de boletines. Inténtalo de nuevo más tarde.'; });
 })();
