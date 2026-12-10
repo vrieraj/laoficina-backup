@@ -28,7 +28,7 @@ SITIO = {
     "actualizado": "10/12/2026",
     # Dirección de la aplicación web de Apps Script (Implementar › Gestionar implementaciones). Vacía = formularios
     # desactivados con aviso (la web puede publicarse antes de tener el servicio).
-    "suscripcion": "",
+    "suscripcion": "https://script.google.com/macros/s/AKfycbzF58QUdWmULovX_R4CilJ2dNjNeHP1tCbF0RqZItQhAxvZQ9ZfJgSY_SxCPD-Xd5ITxQ/exec",
     # (archivo sin .html, texto del menú, ancla opcional)
     "menu": [("index", "La Oficina", ""), ("index", "La Oficina - backup", "#backup"), ("boletin", "Boletín semanal", ""),
              ("eprif", "Qué es el EPRIF", ""), ("privacidad", "Política de privacidad", "")],
