@@ -1,11 +1,13 @@
-/* La Oficina - backup · estilo de informe (paleta del visor de La Oficina) */
+/* La Oficina · estilo de informe (paleta del visor de La Oficina). Colores y fondo: variables de :root; el resto usa solo variables. */
 :root {
   --verde-osc: #2f4a26; --verde: #3f6b31; --verde-hoja: #4f8a3a; --verde-suave: #edf3e7;
   --texto: #1f2a22; --suave: #5f6b5f; --linea: #dfe5da; --fondo: #eef1ea; --hoja: #ffffff;
+  --error: #a3341f; --error-fondo: #fbeae6; --ok: #2f6b2a; --ok-fondo: #e6f3e1; --boton-texto: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --verde-osc: #b9d6a8; --verde: #a5cc8f; --verde-hoja: #8fbf6a; --verde-suave: #243020;
-    --texto: #e6ebe2; --suave: #a9b3a5; --linea: #34402f; --fondo: #161b14; --hoja: #1e251b; }
+    --texto: #e6ebe2; --suave: #a9b3a5; --linea: #34402f; --fondo: #161b14; --hoja: #1e251b;
+    --error: #f0a898; --error-fondo: #3b1f19; --ok: #a5cc8f; --ok-fondo: #243020; --boton-texto: #161b14; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; padding: 40px 0; min-height: 100vh; color: var(--texto); background: radial-gradient(ellipse at 15% 0%, var(--hoja) 0%, var(--fondo) 60%);
@@ -45,6 +47,26 @@ thead th, th[scope="col"] { color: var(--verde-osc); border-bottom: 2px solid va
 tbody th { color: var(--verde-osc); font-weight: 600; white-space: nowrap; }
 .pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 18px; margin-top: 28px; padding: 14px 40px 22px;
   border-top: 1px solid var(--linea); color: var(--suave); font-size: .85rem; }
+.cuerpo h3 { margin: 18px 0 6px; font-size: 1rem; color: var(--verde-osc); }
+.aviso-nota, .nota { font-size: .9rem; color: var(--suave); }
+.aviso-nota { padding: 8px 12px; border-left: 3px solid var(--linea); }
+/* formularios (alta y baja del boletín) */
+.formulario { max-width: 460px; margin: 14px 0 6px; }
+.formulario label { display: block; margin: 12px 0 4px; font-weight: 600; font-size: .95rem; color: var(--verde-osc); }
+.formulario input[type="email"], .formulario input[type="text"] { width: 100%; padding: 9px 11px; font: inherit; color: var(--texto);
+  background: var(--hoja); border: 1px solid var(--linea); border-radius: 3px; }
+.formulario input:focus-visible, .boton:focus-visible { outline: 3px solid var(--verde-hoja); outline-offset: 1px; }
+.formulario .casilla { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; color: var(--texto); }
+.formulario .casilla input { margin-top: 5px; flex: none; }
+.trampa { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.boton { margin-top: 14px; padding: 9px 20px; font: inherit; font-weight: 600; color: var(--boton-texto); background: var(--verde);
+  border: 0; border-radius: 3px; cursor: pointer; }
+.boton:hover:not(:disabled) { background: var(--verde-osc); }
+.boton:disabled { opacity: .55; cursor: default; }
+.mensaje { margin: 12px 0 0; min-height: 1.2em; font-size: .95rem; }
+.mensaje.ok, .mensaje.error { padding: 9px 12px; border-left: 4px solid; border-radius: 2px; text-align: left; }
+.mensaje.ok { color: var(--ok); background: var(--ok-fondo); }
+.mensaje.error { color: var(--error); background: var(--error-fondo); }
 @media (max-width: 640px) {
   body { padding: 0; }
   .hoja { border-radius: 0; border-left: 0; border-right: 0; }

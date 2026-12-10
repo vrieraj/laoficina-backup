@@ -1,0 +1,18 @@
+titulo: Darse de baja del boletín
+subtitulo: Boletín de quemas · EPRIF Pontevedra
+title: Baja del boletín · La Oficina de Quemas
+js: suscripcion.js
+---
+<p>Escribe el correo con el que te suscribiste. Si está en la lista, te enviaremos un mensaje con un enlace para
+confirmar la baja; hasta que lo pulses seguirás recibiendo el boletín.</p>
+<form class="formulario" data-accion="baja" novalidate>
+<label for="email-baja">Tu correo electrónico</label>
+<input id="email-baja" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@ejemplo.es">
+<div class="trampa" aria-hidden="true"><label>No rellenar<input name="web" type="text" tabindex="-1" autocomplete="off"></label></div>
+<button class="boton" type="submit">Enviarme el mensaje de confirmación</button>
+<p class="mensaje" role="status" aria-live="polite"></p>
+</form>
+<p class="nota">Al confirmar la baja se borra tu correo de la lista. Más información en la
+<a href="privacidad.html#boletin">política de privacidad</a>. ¿Prefieres escribirnos?
+<a href="mailto:{{correo}}">{{correo}}</a>.</p>
+<p><a href="boletin.html">← Volver al boletín</a></p>

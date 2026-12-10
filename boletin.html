@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="suscripcion" content="">
+<title>Boletín de quemas · La Oficina de Quemas</title>
+<link rel="icon" href="img/logo_eprif_128.png" type="image/png">
+<link rel="stylesheet" href="estilo.css">
+<script src="suscripcion.js" defer></script>
+</head>
+<body>
+<div class="marca-agua" aria-hidden="true"></div>
+<div class="hoja">
+<header>
+<div class="cabecera">
+<img src="img/logo_eprif_128.png" alt="Logotipo EPRIF">
+<div>
+<p class="entidad">Equipo de Prevención Integral de Incendios Forestales · Pontevedra</p>
+<h1>Boletín de quemas</h1>
+<p class="subtitulo">Condiciones meteorológicas para plantear las quemas de la semana</p>
+</div>
+</div>
+<div class="llama" aria-hidden="true"></div>
+<nav><a href="./">La Oficina</a><a href="./#backup">La Oficina - backup</a><a href="boletin.html" aria-current="page">Boletín semanal</a><a href="eprif.html">Qué es el EPRIF</a><a href="privacidad.html">Política de privacidad</a></nav>
+</header>
+
+<main class="cuerpo">
+<p class="resumen">El EPRIF de Pontevedra publica dos veces por semana, los lunes y los jueves, un boletín con las
+condiciones para plantear quemas prescritas en cuatro zonas de la provincia. Es gratuito y puedes recibirlo en tu correo.</p>
+
+<h2>Qué contiene</h2>
+<ul>
+<li><strong>Ventanas de quema:</strong> semáforo por zona y día con las horas en que se cumplen los límites de prescripción
+(temperatura, humedad relativa, viento y humedad del combustible fino), con el modelo de MeteoGalicia en los primeros días y
+el ECMWF después.</li>
+<li><strong>Situación sinóptica</strong> con mapas del ECMWF, <strong>avisos y fenómenos adversos</strong> y la tendencia de las
+semanas siguientes.</li>
+<li><strong>Estado del combustible:</strong> la semana pasada en las estaciones, humedad de la vegetación por satélite, sequía
+(SPEI) y peligro de incendio (FWI).</li>
+<li><strong>Detalle de cada zona</strong> (Serra da Groba, Montes da Paradanta, Castrovez y Monte Farelo), con probabilidades y
+meteogramas.</li>
+<li>Un <strong>comentario redactado automáticamente con inteligencia artificial</strong>, siempre marcado como tal, que resume
+lo que dicen las predicciones.</li>
+</ul>
+<p class="aviso-nota">El boletín es informativo. No sustituye a los avisos oficiales de AEMET ni de MeteoGalicia ni a la decisión
+del técnico responsable de cada quema.</p>
+
+<h2 id="suscribirse">Recibirlo en tu correo</h2>
+<p>Recibirás el boletín en PDF adjunto, con un resumen en el cuerpo del mensaje, cada lunes y cada jueves. Para evitar altas
+de terceros, te enviaremos un mensaje para que confirmes tu dirección.</p>
+<form class="formulario" data-accion="alta" novalidate>
+<label for="email-alta">Tu correo electrónico</label>
+<input id="email-alta" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nombre@ejemplo.es">
+<div class="trampa" aria-hidden="true"><label>No rellenar<input name="web" type="text" tabindex="-1" autocomplete="off"></label></div>
+<label class="casilla"><input type="checkbox" name="acepto" required>
+<span>He leído la <a href="privacidad.html#boletin">política de privacidad</a> y quiero recibir el boletín.</span></label>
+<button class="boton" type="submit">Suscribirme</button>
+<p class="mensaje" role="status" aria-live="polite"></p>
+</form>
+
+<h2 id="baja">Darte de baja</h2>
+<p>Puedes hacerlo cuando quieras desde <a href="baja.html">esta página</a>, que también enlaza cada boletín en su pie.
+Escribes tu correo y confirmas la baja desde el mensaje que te enviamos.</p>
+</main>
+
+<footer class="pie">
+<span>EPRIF Pontevedra · <a href="mailto:oficina.eprif@gmail.com">oficina.eprif@gmail.com</a></span>
+<span>Documento informativo · actualizado el 10/12/2026</span>
+</footer>
+</div>
+</body>
+</html>
