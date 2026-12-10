@@ -50,6 +50,12 @@ tbody th { color: var(--verde-osc); font-weight: 600; white-space: nowrap; }
 .cuerpo h3 { margin: 18px 0 6px; font-size: 1rem; color: var(--verde-osc); }
 .aviso-nota, .nota { font-size: .9rem; color: var(--suave); }
 .aviso-nota { padding: 8px 12px; border-left: 3px solid var(--linea); }
+/* archivo de boletines */
+.ultimo { margin: 10px 0 14px; padding: 12px 16px; background: var(--verde-suave); border-left: 4px solid var(--verde-hoja); border-radius: 2px; text-align: left; }
+.cuerpo details { margin: 8px 0; border-bottom: 1px solid var(--linea); }
+.cuerpo summary { cursor: pointer; padding: 6px 0; font-weight: 600; color: var(--verde-osc); }
+.cuerpo details ul { margin: 2px 0 10px; }
+.detalle { color: var(--suave); font-size: .9rem; }
 /* formularios (alta y baja del boletín) */
 .formulario { max-width: 460px; margin: 14px 0 6px; }
 .formulario label { display: block; margin: 12px 0 4px; font-weight: 600; font-size: .95rem; color: var(--verde-osc); }
